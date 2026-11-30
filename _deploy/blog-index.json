@@ -1,6 +1,26 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-30",
   "items": [
+    {
+      "slug": "fotografiar-casa-en-venta-cuando-vives-con-mascotas",
+      "title": "Fotografiar una casa en venta cuando vives con mascotas",
+      "tag": "Inmobiliaria",
+      "description": "Cómo preparar una casa con perros o gatos para la sesión de fotos de venta o arriendo en La Serena y Coquimbo, para que las imágenes muestren la casa y no los rastros.",
+      "readTime": "7 min",
+      "published": "2026-11-30",
+      "img": "/assets/photos/inmobiliaria-aerea-sm.jpg",
+      "imgAlt": "Vista aérea de un sector residencial"
+    },
+    {
+      "slug": "fotos-para-academia-de-musica-idiomas-o-danza-antes-de-marzo",
+      "title": "Fotos para una academia antes de las matrículas de marzo",
+      "tag": "Empresas",
+      "description": "Qué fotografiar en una academia de música, idiomas o danza en La Serena y Coquimbo, y cómo preparar la sesión para que las familias la elijan antes de marzo.",
+      "readTime": "7 min",
+      "published": "2026-11-30",
+      "img": "/assets/photos/empresas-retrato-2-sm.jpg",
+      "imgAlt": "Retrato en primer plano con luz de tarde"
+    },
     {
       "slug": "fotografia-muebleria-taller-muebles-a-medida-preparar-sesion",
       "title": "Fotos para una mueblería o taller de muebles a medida: cómo preparar la sesión",
