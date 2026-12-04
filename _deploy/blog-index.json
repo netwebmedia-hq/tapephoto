@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "items": [
+    {
+      "slug": "fotografiar-departamento-amoblado-para-arriendo-de-verano",
+      "title": "Cómo fotografiar un departamento amoblado para el verano",
+      "tag": "Inmobiliaria",
+      "description": "Qué preparar una semana antes, qué hacer el día de la sesión y qué tomas buscan los huéspedes en un departamento de arriendo de verano en La Serena y Coquimbo.",
+      "readTime": "7 min",
+      "published": "2026-12-04",
+      "img": "/assets/photos/inmobiliaria-cover-sm.jpg",
+      "imgAlt": "Portada: bloques isométricos superpuestos"
+    },
     {
       "slug": "fotografiar-vitrina-de-un-local-sin-reflejos",
       "title": "Cómo fotografiar la vitrina de tu local",
