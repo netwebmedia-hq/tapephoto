@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-07",
   "items": [
+    {
+      "slug": "fotografiar-la-flota-de-vehiculos-de-una-empresa-que-preparar",
+      "title": "Fotografiar la flota de vehículos de una empresa",
+      "tag": "Empresas",
+      "description": "Qué preparar antes de fotografiar camionetas, furgones y camiones con logo en La Serena y Coquimbo: lavado, lugar, luz, tomas y coordinación de choferes.",
+      "readTime": "6 min",
+      "published": "2026-12-07",
+      "img": "/assets/photos/tecnica-pits-sm.jpg",
+      "imgAlt": "Trabajo de cobertura desde los pits"
+    },
     {
       "slug": "fotos-del-dia-de-inauguracion-de-un-local-que-preparar",
       "title": "Fotos del día de inauguración de tu local",
