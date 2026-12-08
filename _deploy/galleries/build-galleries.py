@@ -176,6 +176,7 @@ def head(title, desc, canonical, og_img, og_w, og_h, ld, title_es):
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#ffffff">
     <title>{esc(title)}</title>
     <meta name="description" content="{esc(desc)}">
     <link rel="canonical" href="{canonical}">
