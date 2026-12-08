@@ -9,7 +9,7 @@
     <link rel="alternate" hreflang="es-CL" href="https://tapephoto.com/">
     <link rel="alternate" hreflang="en" href="https://tapephoto.com/en/">
     <link rel="alternate" hreflang="x-default" href="https://tapephoto.com/">
-    <meta name="theme-color" content="#0e0b0b">
+    <meta name="theme-color" content="#ffffff">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="TapePhoto">
     <meta property="og:locale" content="en_US">
@@ -30,8 +30,7 @@
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
     <link rel="preload" href="/fonts/inter-300-700.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="/fonts/playfair-display-400-700.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="/assets/home/scrollcraft.css?v=20261019">
-    <link rel="stylesheet" href="/assets/home/home.css?v=20261201">
+    <link rel="stylesheet" href="/assets/home/minimal.css?v=20261208">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -490,77 +489,16 @@
 <body>
 
 <a class="skip" href="#work">Skip to the photographs</a>
-<div class="sc-grain" aria-hidden="true"></div>
 
 <header class="bar">
-    <a class="bar__mark" href="/en/" aria-label="TapePhoto, home"><img src="/images/logo-white.svg?v=2" alt="TapePhoto" width="240" height="64"></a>
+    <a class="bar__mark" href="/en/" aria-label="TapePhoto, home"><img src="/images/logo.svg?v=3" alt="TapePhoto" width="240" height="64"></a>
     <div class="bar__right">
         <nav class="bar__lang" aria-label="Language"><a href="/" lang="es" hreflang="es">ES</a><span aria-hidden="true">/</span><a href="/en/" lang="en" hreflang="en" aria-current="page">EN</a></nav>
-        <button class="btn bar__index" type="button" aria-expanded="false" aria-controls="index">Index</button>
+        <nav class="bar__nav" aria-label="Site"><a href="/galleries/">Galleries</a><a href="/services.html">Services</a><a href="/licensing.html">Licensing</a><a href="/prints.html">Prints</a><a href="/blog/">Blog</a><a href="/about.html">About</a><a href="/contact.html">Contact</a></nav>
     </div>
 </header>
 
-<!-- The index: every object on the wall, then the rest of the site. -->
-<div class="index" id="index" role="dialog" aria-modal="true" aria-label="Index" hidden>
-    <button class="btn index__close" type="button">Close</button>
-    <div class="index__grid">
-        <nav class="index__frames" aria-label="Frames on this page">
-            <h2>On the wall</h2>
-            <ol>
-                <li><a href="#fr-01" data-jump="fr-01"><span class="n">Fr. 01</span><span class="t">The film: 33 Years, 13 Countries</span></a></li>
-                <li><a href="#fr-02" data-jump="fr-02"><span class="n">Fr. 02</span><span class="t">Rally Raid, Atacama Desert</span></a></li>
-                <li><a href="#fr-03" data-jump="fr-03"><span class="n">Fr. 03</span><span class="t">ISDE Chile</span></a></li>
-                <li><a href="#fr-04" data-jump="fr-04"><span class="n">Fr. 04</span><span class="t">Portraits</span></a></li>
-                <li><a href="#fr-05" data-jump="fr-05"><span class="n">Fr. 05</span><span class="t">Live Music</span></a></li>
-                <li><a href="#fr-06" data-jump="fr-06"><span class="n">Fr. 06</span><span class="t">Grand Prix of Long Beach 2018</span></a></li>
-                <li><a href="#fr-07" data-jump="fr-07"><span class="n">Fr. 07</span><span class="t">Las Vegas Nights</span></a></li>
-                <li><a href="#fr-08" data-jump="fr-08"><span class="n">Fr. 08</span><span class="t">Andes &amp; Glaciers</span></a></li>
-                <li><a href="#fr-09" data-jump="fr-09"><span class="n">Fr. 09</span><span class="t">WRC Rally Chile 2019</span></a></li>
-                <li><a href="#fr-10" data-jump="fr-10"><span class="n">Fr. 10</span><span class="t">Real estate</span></a></li>
-                <li><a href="#fr-11" data-jump="fr-11"><span class="n">Fr. 11</span><span class="t">Hotels, cabins &amp; tourism</span></a></li>
-                <li><a href="#fr-12" data-jump="fr-12"><span class="n">Fr. 12</span><span class="t">Businesses &amp; brands</span></a></li>
-                <li><a href="#fr-13" data-jump="fr-13"><span class="n">Fr. 13</span><span class="t">Your business here</span></a></li>
-            </ol>
-        </nav>
-        <nav class="index__pages" aria-label="Site">
-            <h2>Elsewhere</h2>
-            <ul>
-                <li><a href="/galleries/">Galleries <span class="sub">every photograph, by event</span></a></li>
-                <li><a href="/services.html">Services</a></li>
-                <li><a href="/licensing.html">Licensing</a></li>
-                <li><a href="/prints.html">Prints <span class="sub">from the archive, by quote</span></a></li>
-                <li><a href="/blog/">Blog</a></li>
-                <li><a href="/about.html">About</a></li>
-                <li><a href="/contact.html">Contact</a></li>
-                <li><a href="/" lang="es" hreflang="es">Español</a></li>
-                <li><a href="https://www.instagram.com/tapephotocom/" target="_blank" rel="me noopener">@tapephotocom</a></li>
-            </ul>
-            <div class="index__cta">
-                <a class="btn btn--primary" href="/contact.html">Request a quote</a>
-                <a class="btn" href="/licensing.html#inquiry">License</a>
-            </div>
-        </nav>
-    </div>
-</div>
 
-<!-- Contact strip: one frame per object, negatives until seen. -->
-<nav class="strip" aria-label="Contact strip">
-    <ol>
-        <li><a href="#fr-01" data-jump="fr-01" aria-label="Frame 01, the film"><img src="/assets/home/strip/01.jpg" alt="Rally car on a forest gravel road, a frame from the film" width="96" height="64" loading="lazy" decoding="async"><span class="n" aria-hidden="true">01</span></a></li>
-        <li><a href="#fr-02" data-jump="fr-02" aria-label="Frame 02, Rally Raid, Atacama Desert"><img src="/assets/home/strip/02.jpg" alt="Yellow rally-raid car at speed across the Atacama desert" width="96" height="64" loading="lazy" decoding="async"><span class="n" aria-hidden="true">02</span></a></li>
-        <li><a href="#fr-03" data-jump="fr-03" aria-label="Frame 03, ISDE Chile"><img src="/assets/home/strip/03.jpg" alt="Enduro rider airborne under the finish banner at ISDE Chile" width="96" height="64" loading="lazy" decoding="async"><span class="n" aria-hidden="true">03</span></a></li>
-        <li><a href="#fr-04" data-jump="fr-04" aria-label="Frame 04, Portraits"><img src="/assets/home/strip/04.jpg" alt="Black-and-white portrait of a man raising two fingers" width="96" height="64" loading="lazy" decoding="async"><span class="n" aria-hidden="true">04</span></a></li>
-        <li><a href="#fr-05" data-jump="fr-05" aria-label="Frame 05, Live Music"><img src="/assets/home/strip/05.jpg" alt="Concert crowd facing a stage lit in red and blue" width="96" height="64" loading="lazy" decoding="async"><span class="n" aria-hidden="true">05</span></a></li>
-        <li><a href="#fr-06" data-jump="fr-06" aria-label="Frame 06, Grand Prix of Long Beach 2018"><img src="/assets/home/strip/06.jpg" alt="Blue and yellow IndyCar at the 2018 Grand Prix of Long Beach" width="96" height="64" loading="lazy" decoding="async"><span class="n" aria-hidden="true">06</span></a></li>
-        <li><a href="#fr-07" data-jump="fr-07" aria-label="Frame 07, Las Vegas Nights"><img src="/assets/home/strip/07.jpg" alt="Flaming neon casino sign at night in Las Vegas" width="96" height="64" loading="lazy" decoding="async"><span class="n" aria-hidden="true">07</span></a></li>
-        <li><a href="#fr-08" data-jump="fr-08" aria-label="Frame 08, Andes and Glaciers"><img src="/assets/home/strip/08.jpg" alt="Two hikers looking at red and purple Andes mountainsides" width="96" height="64" loading="lazy" decoding="async"><span class="n" aria-hidden="true">08</span></a></li>
-        <li><a href="#fr-09" data-jump="fr-09" aria-label="Frame 09, WRC Rally Chile 2019"><img src="/assets/home/strip/09.jpg" alt="Red rally car sliding on gravel at WRC Rally Chile 2019" width="96" height="64" loading="lazy" decoding="async"><span class="n" aria-hidden="true">09</span></a></li>
-        <li><a href="#fr-10" data-jump="fr-10" aria-label="Frame 10, Real estate"><img src="/assets/home/strip/10.jpg" alt="Housing blocks on a coastal hillside at dusk, real estate view" width="96" height="64" loading="lazy" decoding="async"><span class="n" aria-hidden="true">10</span></a></li>
-        <li><a href="#fr-11" data-jump="fr-11" aria-label="Frame 11, Hotels, cabins and tourism"><img src="/assets/home/strip/11.jpg" alt="Beach promenade with palm trees at sunset on the Chilean coast" width="96" height="64" loading="lazy" decoding="async"><span class="n" aria-hidden="true">11</span></a></li>
-        <li><a href="#fr-12" data-jump="fr-12" aria-label="Frame 12, Businesses and brands"><img src="/assets/home/strip/12.jpg" alt="Smiling woman in a studio portrait for businesses and brands" width="96" height="64" loading="lazy" decoding="async"><span class="n" aria-hidden="true">12</span></a></li>
-        <li><a href="#fr-13" data-jump="fr-13" aria-label="Frame 13, Your business here"><img src="/assets/home/strip/13.jpg" alt="Office towers in downtown San Diego under a blue sky, a frame for businesses" width="96" height="64" loading="lazy" decoding="async"><span class="n" aria-hidden="true">13</span></a></li>
-    </ol>
-</nav>
 
 <main id="main">
 
@@ -604,7 +542,7 @@
                 <span class="wire" aria-hidden="true"></span>
                 <div class="rail-lead">
                     <h2 id="work-h">From the archive</h2>
-                    <p>Prints from his galleries, still on the line. Most can be licensed; some galleries are editorial use only. <a href="/licensing.html">See licensing</a>.</p>
+                    <p>A selection from his galleries. Most can be licensed; some galleries are editorial use only. <a href="/licensing.html">See licensing</a>.</p>
                     <p class="rail-hint" aria-hidden="true">Swipe <span>&rarr;</span></p>
                 </div>
                 <article class="item" id="fr-02" tabindex="-1">
@@ -699,7 +637,7 @@
                     </div>
                 </article>
                 <div class="rail-end">
-                    <p>The line ends here. The archive does not.</p>
+                    <p>There is much more in the archive.</p>
                     <a class="btn" href="/galleries/">All galleries</a>
                 </div>
             </div>
@@ -861,7 +799,7 @@
         <footer class="footer foot sc-wrap">
             <div class="footer-inner">
                 <div class="footer-brand">
-                    <a href="/en/" aria-label="TapePhoto, home"><img src="/images/logo-white.svg?v=2" alt="TapePhoto" width="240" height="64" loading="lazy"></a>
+                    <a href="/en/" aria-label="TapePhoto, home"><img src="/images/logo.svg?v=3" alt="TapePhoto" width="240" height="64" loading="lazy"></a>
                     <p>Carlos Martinez Photography<br>Coquimbo, Chile</p>
                     <div class="footer-contact">
                         <a href="mailto:carlos@netwebmedia.com">carlos@netwebmedia.com</a>
@@ -897,8 +835,6 @@
 
 </main>
 
-<script src="/assets/home/scrollcraft.js?v=20261019"></script>
-<script src="/assets/home/home.js?v=20261125"></script>
 <script src="/main.js?v=20261129" defer></script>
 </body>
 </html>
