@@ -16,7 +16,7 @@ name: Publish Blog Posts (Scheduled)
 on:
   schedule:
     - cron: '0 14 * * *'   # 10:00 Santiago
-    - cron: '0 20 * * *'   # 16:00 Santiago
+    # 1 blog/day (Carlos 2026-12-08: 1-3 a day by social volume; TapePhoto posts ~5/day)
   workflow_dispatch:
     inputs:
       limit:
