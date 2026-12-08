@@ -179,6 +179,7 @@ function renderPost(post) {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#ffffff">
     <title>${esc(brandTitle(post.title))}</title>
     <meta name="description" content="${esc(post.description)}">
     <link rel="canonical" href="${ORIGIN}/blog/${post.slug}.html">
@@ -278,6 +279,7 @@ ${it.img ? `                <a class="blog-card-thumb" href="${esc(it.slug)}.htm
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#ffffff">
     <title>Blog | Fotograf&iacute;a Inmobiliaria y Comercial en La Serena - TapePhoto</title>
     <meta name="description" content="Gu&iacute;as pr&aacute;cticas de fotograf&iacute;a inmobiliaria, corporativa, de hoteles y drone en La Serena y Coquimbo: c&oacute;mo preparar la sesi&oacute;n y qu&eacute; esperar del proceso.">
     <link rel="canonical" href="${ORIGIN}/blog/">
