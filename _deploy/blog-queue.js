@@ -151,6 +151,22 @@ const SUBJECTS = [
   { key: 'cada-cuanto-renovar-fotos',       prompt: 'cada cuánto conviene renovar las fotos de un negocio',                tag: 'Técnica' },
   { key: 'guia-de-estilo-fotografico',      prompt: 'una guía de estilo fotográfico para que la marca se vea siempre igual', tag: 'Técnica' },
   { key: 'fondo-blanco-vs-ambientada',      prompt: 'producto en fondo blanco frente a foto ambientada',                   tag: 'Técnica' },
+
+  // ─── Ampliación 2026-12-08 ─────────────────────────────────────────────────
+  // El espacio se agotó el 2026-12-08 (0 combinaciones, cola en 0). Rubros de
+  // la región que el corpus aún no cubre — un subject = un post.
+  { key: 'fotografia-olivares-agroturismo',     prompt: 'fotografía para olivares, almazaras y agroturismo en el Valle del Elqui y Limarí', tag: 'Turismo' },
+  { key: 'fotografia-productos-regionales',     prompt: 'fotografía de productos regionales (papaya, dulces, conservas) para vender fuera de la región', tag: 'Empresas' },
+  { key: 'fotografia-proveedores-mineros',      prompt: 'fotografía para proveedores de la minería: equipos, faenas y certificaciones', tag: 'Empresas' },
+  { key: 'fotografia-casas-patrimoniales',      prompt: 'fotografiar casas patrimoniales del centro histórico de La Serena para venta o arriendo', tag: 'Inmobiliaria' },
+  { key: 'fotografia-residencias-adulto-mayor', prompt: 'fotografía para residencias y centros de adulto mayor', tag: 'Empresas' },
+  { key: 'fotografia-tiendas-de-mascotas',      prompt: 'fotografía para tiendas de mascotas, peluquerías caninas y guarderías', tag: 'Empresas' },
+  { key: 'fotografia-banqueteria-catering',     prompt: 'fotografía para banqueteras y servicios de catering', tag: 'Eventos' },
+  { key: 'fotografia-bares-cocteleria',         prompt: 'fotografía para bares y coctelería: tragos, barra y ambiente nocturno', tag: 'Turismo' },
+  { key: 'fotografia-maquinaria-arriendo',      prompt: 'fotografía de maquinaria y equipos para arriendo o venta', tag: 'Empresas' },
+  { key: 'fotografia-servicios-a-domicilio',    prompt: 'fotografía para empresas de servicios a domicilio (gasfitería, aseo, jardinería)', tag: 'Empresas' },
+  { key: 'fotografia-escuelas-de-conduccion',   prompt: 'fotografía para escuelas de conducción y centros de capacitación', tag: 'Empresas' },
+  { key: 'fotos-campana-financiamiento-colectivo', prompt: 'fotos para una campaña de financiamiento colectivo o preventa', tag: 'Técnica' },
 ];
 
 const ANGLES = [
