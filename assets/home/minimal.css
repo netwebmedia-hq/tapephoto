@@ -54,8 +54,10 @@ h2 { font-size: clamp(1.4rem, 2.2vw, 1.9rem); margin-bottom: 1rem; }
 /* ---------- buttons ---------- */
 .btn { display: inline-block; font: 400 0.72rem/1 var(--sans); letter-spacing: 0.14em; text-transform: uppercase; text-decoration: none;
   padding: 14px 22px; border: 1px solid var(--ink); color: var(--ink); background: none; margin: 0 8px 8px 0; cursor: pointer; transition: background .2s, color .2s; }
-.btn:hover, .btn--primary { background: var(--ink); color: var(--paper); }
-.btn--primary:hover { background: var(--accent); border-color: var(--accent); }
+/* Primary = the site-wide safelight coral (style.css "ONE PRIMARY BUTTON", #170807 on #ff6450 = 6.9:1). */
+.btn:hover { background: var(--ink); color: var(--paper); }
+.btn--primary { background: #ff6450; color: #170807; border-color: #ff6450; }
+.btn--primary:hover { background: #ff7a68; border-color: #ff7a68; color: #170807; }
 
 /* ---------- captions (the old wall labels) ---------- */
 .label { padding-top: 12px; font-size: 0.9rem; }
