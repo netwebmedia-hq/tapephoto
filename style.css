@@ -37,13 +37,16 @@
 */
 
 :root {
-    --white: #FFFFFF;
-    --black: #0A0A0A;
-    --gray-100: #F5F5F5;
-    --gray-200: #E5E5E5;
-    --gray-400: #999;
-    --gray-600: #666;
-    --serif: 'Playfair Display', Georgia, serif;
+    /* Minimal theme (2026-12-08): the palette is inverted, so --white is the ink and
+       --black the paper; photo-overlay blocks restore the dark pair (end of file). */
+    --white: #111111;
+    --black: #FFFFFF;
+    --fg: 17, 17, 17;
+    --gray-100: #1A1A1A;
+    --gray-200: #333333;
+    --gray-400: #6B6B6B;
+    --gray-600: #767676;
+    --serif: 'Inter', -apple-system, 'Segoe UI', sans-serif;
     --sans: 'Inter', -apple-system, sans-serif;
     --ease: cubic-bezier(0.19, 1, 0.22, 1);
 }
@@ -108,7 +111,7 @@ body {
 /* Instagram handle chip in nav */
 .nav .nav-ig {
     padding: 6px 14px;
-    border: 1px solid rgba(255,255,255,0.35);
+    border: 1px solid rgba(var(--fg), 0.35);
     border-radius: 999px;
     font-size: 0.7rem !important;
     letter-spacing: 0.1em !important;
@@ -131,7 +134,7 @@ body {
     text-align: center;
     margin-top: 22px;
     padding: 10px 22px;
-    border: 1px solid rgba(255,255,255,0.55);
+    border: 1px solid rgba(var(--fg), 0.55);
     border-radius: 999px;
     color: var(--white);
     text-decoration: none;
@@ -433,7 +436,7 @@ body {
     text-transform: uppercase;
     letter-spacing: 0.15em;
     padding: 14px 36px;
-    border: 1px solid rgba(255,255,255,0.4);
+    border: 1px solid rgba(var(--fg), 0.4);
     transition: all 0.4s var(--ease);
 }
 
@@ -445,7 +448,7 @@ body {
 /* ============ FOOTER ============ */
 .footer {
     background: var(--black);
-    border-top: 1px solid rgba(255,255,255,0.1);
+    border-top: 1px solid rgba(var(--fg), 0.1);
     padding: 80px 40px 40px;
 }
 
@@ -499,7 +502,7 @@ body {
 
 .newsletter-form {
     display: flex;
-    border: 1px solid rgba(255,255,255,0.2);
+    border: 1px solid rgba(var(--fg), 0.2);
 }
 
 .newsletter-form input {
@@ -514,7 +517,7 @@ body {
 }
 
 .newsletter-form input::placeholder {
-    color: rgba(255,255,255,0.3);
+    color: rgba(var(--fg), 0.3);
 }
 
 .newsletter-form button {
@@ -539,7 +542,7 @@ body {
     text-align: center;
     margin-top: 60px;
     padding-top: 30px;
-    border-top: 1px solid rgba(255,255,255,0.06);
+    border-top: 1px solid rgba(var(--fg), 0.06);
 }
 
 /* Explicit greys, no opacity: the 0.55 on the paragraph multiplied with the
@@ -549,12 +552,12 @@ body {
 .footer-bottom p {
     font-size: 0.65rem;
     letter-spacing: 0.1em;
-    color: #A3A3A3;
+    color: var(--gray-600);
     text-transform: uppercase;
 }
 
 .footer-bottom p a {
-    color: #D4D4D4;
+    color: var(--gray-200);
     text-decoration: underline;
     text-underline-offset: 2px;
 }
@@ -727,7 +730,7 @@ body {
 .form-group select,
 .form-group textarea {
     padding: 14px 16px;
-    border: 1px solid rgba(255,255,255,0.35); /* 1.47:1 -> 3.31:1; the border is the only cue a field exists */
+    border: 1px solid rgba(var(--fg), 0.35); /* 1.47:1 -> 3.31:1; the border is the only cue a field exists */
     background: transparent;
     color: var(--white);
     font-family: var(--sans);
@@ -745,7 +748,7 @@ body {
 .form-group input:focus,
 .form-group select:focus,
 .form-group textarea:focus {
-    border-color: rgba(255,255,255,0.5);
+    border-color: rgba(var(--fg), 0.5);
 }
 
 .form-group input::placeholder,
@@ -753,7 +756,7 @@ body {
     /* Placeholders carry the only worked examples on the page
        ("Ej: casa en Peñuelas, 3D/2B con patio…") — 1.77:1 was a third of the
        WCAG minimum. 0.55 gives 6.26:1. */
-    color: rgba(255,255,255,0.55);
+    color: rgba(var(--fg), 0.55);
 }
 
 .submit-btn {
@@ -884,7 +887,7 @@ body {
 .footer-credit { margin-top: 10px; }
 
 .footer-credit a {
-    color: #D4D4D4;
+    color: var(--gray-200);
     text-decoration: underline;
     text-underline-offset: 2px;
 }
@@ -964,7 +967,7 @@ body {
     text-transform: uppercase;
     letter-spacing: 0.15em;
     padding: 14px 36px;
-    border: 1px solid rgba(255, 255, 255, 0.5);
+    border: 1px solid rgba(var(--fg), 0.5);
     transition: all 0.4s var(--ease);
 }
 
@@ -1002,7 +1005,7 @@ body {
     text-transform: uppercase;
     letter-spacing: 0.15em;
     opacity: 0.75;
-    border-bottom: 1px solid rgba(255,255,255,0.3);
+    border-bottom: 1px solid rgba(var(--fg), 0.3);
     padding-bottom: 2px;
     transition: opacity 0.3s;
 }
@@ -1041,8 +1044,8 @@ body {
 }
 
 .service-card {
-    border: 1px solid rgba(255,255,255,0.12);
-    background: rgba(255,255,255,0.02);
+    border: 1px solid rgba(var(--fg), 0.12);
+    background: rgba(var(--fg), 0.02);
     padding: 48px 40px;
     display: flex;
     flex-direction: column;
@@ -1052,8 +1055,8 @@ body {
    same card shape, a brighter border/background sets it apart from the
    quote-only cards around it without adding a new brand color. */
 .service-card-fixed {
-    border-color: rgba(255,255,255,0.35);
-    background: rgba(255,255,255,0.05);
+    border-color: rgba(var(--fg), 0.35);
+    background: rgba(var(--fg), 0.05);
 }
 
 .services-grid-3 { grid-template-columns: repeat(3, 1fr); }
@@ -1128,8 +1131,8 @@ body {
 }
 
 .bundle-inner {
-    border: 1px solid rgba(255,255,255,0.15);
-    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(var(--fg), 0.15);
+    background: rgba(var(--fg), 0.03);
     padding: 60px 40px;
     text-align: center;
 }
@@ -1166,7 +1169,7 @@ body {
 }
 
 .faq-item {
-    border-bottom: 1px solid rgba(255,255,255,0.1);
+    border-bottom: 1px solid rgba(var(--fg), 0.1);
 }
 
 .faq-item summary {
@@ -1307,12 +1310,12 @@ body {
 }
 
 .lp-benefit {
-    border: 1px solid rgba(255,255,255,0.1);
+    border: 1px solid rgba(var(--fg), 0.1);
     padding: 32px 28px;
     transition: border-color 0.4s var(--ease);
 }
 
-.lp-benefit:hover { border-color: rgba(255,255,255,0.28); }
+.lp-benefit:hover { border-color: rgba(var(--fg), 0.28); }
 
 .lp-benefit h3 {
     font-size: 1.05rem;
@@ -1324,7 +1327,7 @@ body {
 .lp-benefit h3 a {
     color: var(--white);
     text-decoration: none;
-    border-bottom: 1px solid rgba(255,255,255,0.25);
+    border-bottom: 1px solid rgba(var(--fg), 0.25);
     padding-bottom: 2px;
     transition: border-color 0.3s var(--ease);
 }
@@ -1377,7 +1380,7 @@ body {
     max-width: 1200px;
     margin: 0 auto;
     padding: 90px 40px 110px;
-    border-top: 1px solid rgba(255,255,255,0.1);
+    border-top: 1px solid rgba(var(--fg), 0.1);
 }
 
 .lp-convert h2 {
@@ -1426,7 +1429,7 @@ body {
    language switch rather than another nav item. */
 .nav-es {
     opacity: 0.75;
-    border: 1px solid rgba(255, 255, 255, 0.28);
+    border: 1px solid rgba(var(--fg), 0.28);
     padding: 4px 10px !important;
     border-radius: 3px;
     transition: opacity 0.3s var(--ease), border-color 0.3s var(--ease);
@@ -1557,7 +1560,7 @@ body {
 }
 
 .blog-card {
-    border-top: 1px solid rgba(255,255,255,0.12);
+    border-top: 1px solid rgba(var(--fg), 0.12);
     padding: 36px 0;
 }
 
@@ -1664,8 +1667,8 @@ body {
 .article .faq-item p { opacity: 0.65; }
 
 .article-cta {
-    border: 1px solid rgba(255,255,255,0.12);
-    background: rgba(255,255,255,0.02);
+    border: 1px solid rgba(var(--fg), 0.12);
+    background: rgba(var(--fg), 0.02);
     padding: 36px 32px;
     margin: 56px 0 36px;
     text-align: center;
@@ -1723,7 +1726,7 @@ body {
 .gallery-page { padding-top: 110px; }
 .gallery-hero { max-width: 900px; margin: 0 auto; padding: 40px 40px 50px; text-align: center; }
 .gallery-crumbs { font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; opacity: 0.55; margin-bottom: 22px; }
-.gallery-crumbs a { color: inherit; text-decoration: none; border-bottom: 1px solid rgba(255,255,255,0.3); }
+.gallery-crumbs a { color: inherit; text-decoration: none; border-bottom: 1px solid rgba(var(--fg), 0.3); }
 .gallery-kicker { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.2em; opacity: 0.6; margin-bottom: 14px; }
 .gallery-hero h1 { font-family: var(--serif); font-size: clamp(2.2rem, 5vw, 4rem); font-weight: 700; letter-spacing: -1px; line-height: 1.1; margin-bottom: 22px; }
 .gallery-intro { font-size: 1.05rem; line-height: 1.75; opacity: 0.8; max-width: 720px; margin: 0 auto; }
@@ -1746,10 +1749,10 @@ body {
 .gallery-cta h2, .gallery-more h2 { font-family: var(--serif); font-size: clamp(1.6rem, 3vw, 2.4rem); margin-bottom: 12px; }
 .gallery-cta p { opacity: 0.7; margin-bottom: 26px; }
 .gallery-btn { display: inline-block; margin: 6px; padding: 13px 28px; border-radius: 999px; background: var(--white); color: var(--black); text-decoration: none; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; }
-.gallery-btn-ghost { background: transparent; color: var(--white); border: 1px solid rgba(255,255,255,0.5); }
+.gallery-btn-ghost { background: transparent; color: var(--white); border: 1px solid rgba(var(--fg), 0.5); }
 .gallery-more { text-align: center; padding: 30px 40px 90px; }
 .gallery-more-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 18px; }
-.gallery-more-links a { color: var(--white); text-decoration: none; padding: 8px 16px; border: 1px solid rgba(255,255,255,0.25); border-radius: 999px; font-size: 0.8rem; }
+.gallery-more-links a { color: var(--white); text-decoration: none; padding: 8px 16px; border: 1px solid rgba(var(--fg), 0.25); border-radius: 999px; font-size: 0.8rem; }
 .gallery-more-links a:hover { border-color: var(--white); }
 
 .home-galleries { padding: 0 0 20px; }
@@ -1776,7 +1779,7 @@ body {
 
 /* Galleries v2 — category sections (2026-10-02) */
 .gallery-jump { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 26px; }
-.gallery-jump a { color: var(--white); text-decoration: none; padding: 7px 14px; border: 1px solid rgba(255,255,255,0.25); border-radius: 999px; font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; }
+.gallery-jump a { color: var(--white); text-decoration: none; padding: 7px 14px; border: 1px solid rgba(var(--fg), 0.25); border-radius: 999px; font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; }
 .gallery-jump a:hover { border-color: var(--white); }
 .gallery-section { padding: 30px 0 10px; scroll-margin-top: 90px; }
 .gallery-section-head { padding: 20px 40px 18px; display: flex; align-items: baseline; gap: 18px; flex-wrap: wrap; }
@@ -1804,7 +1807,7 @@ body {
 .proof-strip { padding: 36px 40px 8px; max-width: 1200px; margin: 0 auto; text-align: center; }
 .proof-lead { font-size: 0.75rem; letter-spacing: 0.18em; text-transform: uppercase; opacity: 0.7; margin-bottom: 10px; }
 .proof-list { font-family: var(--serif); font-size: clamp(1.05rem, 1.8vw, 1.35rem); line-height: 1.9; }
-.proof-list a { color: var(--white); text-decoration: underline; text-underline-offset: 4px; text-decoration-color: rgba(255,255,255,0.35); }
+.proof-list a { color: var(--white); text-decoration: underline; text-underline-offset: 4px; text-decoration-color: rgba(var(--fg), 0.35); }
 .proof-list a:hover, .proof-list a:focus-visible { text-decoration-color: var(--white); }
 
 /* Licensing inquiry */
@@ -1812,7 +1815,7 @@ body {
 .lic-inquiry-inner { max-width: 760px; margin: 0 auto; }
 .lic-inquiry h2 { font-family: var(--serif); font-size: clamp(1.6rem, 3vw, 2.3rem); margin-bottom: 12px; }
 .lic-inquiry-lead { opacity: 0.85; margin-bottom: 14px; }
-.lic-inquiry-rights { font-size: 0.9rem; opacity: 0.7; margin-bottom: 30px; border-left: 2px solid rgba(255,255,255,0.35); padding-left: 14px; }
+.lic-inquiry-rights { font-size: 0.9rem; opacity: 0.7; margin-bottom: 30px; border-left: 2px solid rgba(var(--fg), 0.35); padding-left: 14px; }
 .lic-form { max-width: none; }
 .form-group select { appearance: none; background-image: linear-gradient(45deg, transparent 50%, #fff 50%), linear-gradient(135deg, #fff 50%, transparent 50%); background-position: calc(100% - 20px) 55%, calc(100% - 14px) 55%; background-size: 6px 6px, 6px 6px; background-repeat: no-repeat; padding-right: 40px; }
 .form-group select option { color: #111; background: #fff; }
@@ -1825,9 +1828,9 @@ body {
 /* Archive search */
 .gallery-search { max-width: 720px; margin: 8px auto 36px; padding: 0 24px; }
 .gallery-search label { display: block; font-size: 0.7rem; letter-spacing: 0.15em; text-transform: uppercase; opacity: 0.7; margin-bottom: 8px; }
-.gallery-search input { width: 100%; padding: 14px 16px; background: transparent; color: var(--white); border: 1px solid rgba(255,255,255,0.35); font-family: var(--sans); font-size: 1rem; }
+.gallery-search input { width: 100%; padding: 14px 16px; background: transparent; color: var(--white); border: 1px solid rgba(var(--fg), 0.35); font-family: var(--sans); font-size: 1rem; }
 .gallery-search input:focus-visible { outline: 2px solid var(--white); outline-offset: 2px; }
-.gallery-search input::placeholder { color: rgba(255,255,255,0.55); }
+.gallery-search input::placeholder { color: rgba(var(--fg), 0.55); }
 .gallery-search-status { min-height: 1.4em; font-size: 0.85rem; opacity: 0.8; margin-top: 8px; }
 
 /* Lightbox: licence the photo on screen */
@@ -1844,7 +1847,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
 
 /* Prints page: one card per frame, quote-only (no price anywhere). */
 .print-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; max-width: 1200px; margin: 50px auto 0; padding: 0 24px; }
-.print-card { border: 1px solid rgba(255,255,255,0.12); background: rgba(255,255,255,0.02); display: flex; flex-direction: column; }
+.print-card { border: 1px solid rgba(var(--fg), 0.12); background: rgba(var(--fg), 0.02); display: flex; flex-direction: column; }
 .print-card > a { display: block; }
 .print-card img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: contain; background: #000; }
 .print-card-body { display: flex; flex-direction: column; gap: 8px; flex: 1; padding: 22px 24px 28px; }
@@ -1859,7 +1862,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
 
 /* ============ Language link on gallery pages + phone touch targets (Joni r1, 2026-11-23) ============ */
 .gallery-es { margin: 0 0 14px; font-size: 0.8rem; letter-spacing: 0.04em; }
-.gallery-es a { color: var(--white); text-decoration: none; border-bottom: 1px solid rgba(255,255,255,0.45); padding: 4px 0; }
+.gallery-es a { color: var(--white); text-decoration: none; border-bottom: 1px solid rgba(var(--fg), 0.45); padding: 4px 0; }
 .gallery-es a:hover { border-bottom-color: var(--white); }
 @media (max-width: 768px) {
     /* Every link and button in nav, hero, footer and forms is at least 44px tall at phone width. */
@@ -1890,7 +1893,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
 html[lang="es"] .bi[lang="en"], html:not([lang="es"]) .bi[lang="es"] { display: none !important; }
 .gallery-langbar { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px 16px; margin-bottom: 14px; text-align: left; }
 .gallery-langbar .gallery-es { margin: 0; }
-.lang-toggle { display: inline-flex; border: 1px solid rgba(255,255,255,0.5); border-radius: 999px; overflow: hidden; }
+.lang-toggle { display: inline-flex; border: 1px solid rgba(var(--fg), 0.5); border-radius: 999px; overflow: hidden; }
 .lang-btn { appearance: none; -webkit-appearance: none; background: transparent; color: var(--white); border: 0; font: inherit; font-size: 0.75rem; font-weight: 600; letter-spacing: 0.12em; min-width: 52px; min-height: 36px; padding: 0 14px; cursor: pointer; }
 .lang-btn[aria-pressed="true"] { background: var(--white); color: var(--black); }
 .lang-btn:focus-visible { outline: 2px solid var(--white); outline-offset: -4px; }
@@ -1905,31 +1908,31 @@ html[lang="es"] .bi[lang="en"], html:not([lang="es"]) .bi[lang="es"] { display: 
 }
 
 /* Services page: solid high-contrast text (7:1 or better) instead of faded white, lead + chips + photo up top. */
-.services-page .services-lead { opacity: 1; color: #ECECEC; font-size: 1.15rem; line-height: 1.6; }
+.services-page .services-lead { opacity: 1; color: var(--gray-200); font-size: 1.15rem; line-height: 1.6; }
 .services-intro-split { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 56px; align-items: center; max-width: 1200px; padding: 0 24px; text-align: left; }
 .services-intro-split h1 { margin-bottom: 18px; }
 .services-photo { margin: 0; }
-.services-photo img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border: 1px solid rgba(255,255,255,0.14); }
-.services-photo figcaption { margin-top: 8px; font-size: 0.75rem; letter-spacing: 0.06em; color: #CFCFCF; }
+.services-photo img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border: 1px solid rgba(var(--fg), 0.14); }
+.services-photo figcaption { margin-top: 8px; font-size: 0.75rem; letter-spacing: 0.06em; color: var(--gray-200); }
 .services-chips { list-style: none; display: flex; flex-wrap: wrap; gap: 10px; margin: 26px 0 0; padding: 0; }
-.services-chips a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border: 1px solid rgba(255,255,255,0.55); border-radius: 999px; color: var(--white); text-decoration: none; font-size: 0.85rem; font-weight: 600; }
+.services-chips a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border: 1px solid rgba(var(--fg), 0.55); border-radius: 999px; color: var(--white); text-decoration: none; font-size: 0.85rem; font-weight: 600; }
 .services-chips a:hover, .services-chips a:focus-visible { background: var(--white); color: var(--black); }
 .services-page .services-grid { margin-top: 56px; }
 .services-page .service-card { scroll-margin-top: 96px; }
-.services-page .service-tag { opacity: 1; color: #D2D2D2; font-size: 0.72rem; }
-.services-page .service-price-note { opacity: 1; color: #E0E0E0; }
-.services-page .service-card p, .services-page .service-card ul { opacity: 1; color: #E0E0E0; }
-.services-page .service-card ul li::before { opacity: 1; color: #B8B8B8; }
-.services-page .bundle-inner { opacity: 1; color: #E0E0E0; }
-.services-page .faq-item p, .services-page .lp-section-lead, .services-page .lp-benefit p { opacity: 1; color: #E0E0E0; }
+.services-page .service-tag { opacity: 1; color: var(--gray-200); font-size: 0.72rem; }
+.services-page .service-price-note { opacity: 1; color: var(--gray-200); }
+.services-page .service-card p, .services-page .service-card ul { opacity: 1; color: var(--gray-200); }
+.services-page .service-card ul li::before { opacity: 1; color: var(--gray-600); }
+.services-page .bundle-inner { opacity: 1; color: var(--gray-200); }
+.services-page .faq-item p, .services-page .lp-section-lead, .services-page .lp-benefit p { opacity: 1; color: var(--gray-200); }
 @media (max-width: 860px) {
     .services-intro-split { grid-template-columns: 1fr; gap: 28px; }
 }
 
 /* Licensing page: the availability note had no space above it and read as part of the paragraph. */
-.lic-inquiry-rights.lic-hold { margin-top: 28px; opacity: 1; color: #E6E6E6; }
+.lic-inquiry-rights.lic-hold { margin-top: 28px; opacity: 1; color: var(--gray-200); }
 
-.services-page .bundle-inner p { opacity: 1; color: #E0E0E0; }
+.services-page .bundle-inner p { opacity: 1; color: var(--gray-200); }
 .services-page .service-card p a, .services-page .bundle-inner p a { color: var(--white); text-decoration: underline; text-underline-offset: 3px; }
 /* The footer "made by" line wraps on narrow phones instead of overflowing its box. */
 @media (max-width: 768px) { .nwm-credit-cta { white-space: normal; } }
@@ -1975,7 +1978,7 @@ html[lang="es"] .bi[lang="en"], html:not([lang="es"]) .bi[lang="es"] { display: 
 /* Contact: the watermark is already inside the photograph, so the credit sits below it, not over it. */
 .contact-image { display: flex; flex-direction: column; }
 .contact-image img { flex: 1 1 auto; min-height: 0; }
-.contact-image .photo-credit { position: static; display: block; margin-top: 8px; font-size: 0.72rem; letter-spacing: 0.08em; color: #CFCFCF; text-shadow: none; }
+.contact-image .photo-credit { position: static; display: block; margin-top: 8px; font-size: 0.72rem; letter-spacing: 0.08em; color: var(--gray-200); text-shadow: none; }
 @media (min-width: 1100px) {
     .contact-image { height: auto; }
     .contact-image img { height: 330px; flex: none; }
@@ -2015,9 +2018,9 @@ html[lang="es"] .bi[lang="en"], html:not([lang="es"]) .bi[lang="es"] { display: 
    (main.js toggles .is-scrolled past 40px) so content never reads through the nav or logo.
    No backdrop-filter on purpose: it would make the fixed mobile menu overlay size to the header. */
 .header { transition: background-color 0.25s ease, border-color 0.25s ease; border-bottom: 1px solid transparent; }
-.header.is-scrolled { background: #0a0a0a; border-bottom-color: rgba(255, 255, 255, 0.14); }
+.header.is-scrolled { background: #0a0a0a; border-bottom-color: rgba(var(--fg), 0.14); }
 /* No script, no class: keep the header solid always (never overprints). */
-@media (scripting: none) { .header { background: var(--black); border-bottom-color: rgba(255, 255, 255, 0.14); } }
+@media (scripting: none) { .header { background: var(--black); border-bottom-color: rgba(var(--fg), 0.14); } }
 @media (prefers-reduced-motion: reduce) { .header { transition: none; } }
 
 /* 2. Proof tiles: the caption sat in the flow under a 100%-high image and was clipped by the tile. */
@@ -2107,3 +2110,20 @@ details.fold > summary::-webkit-details-marker { display: none; }
 }
 .contact-direct .btn-whatsapp { background: transparent; color: #25D366; border-color: rgba(37, 211, 102, 0.5); }
 .contact-direct .btn-whatsapp:hover { background: #25D366; border-color: #25D366; color: var(--black); }
+
+
+/* ============ MINIMAL THEME (2026-12-08) ============
+   White-gallery portfolio pattern, same as assets/home/minimal.css on the homepage. */
+.logo { font-family: 'Playfair Display', Georgia, serif; }
+h1, h2, h3 { font-weight: 300 !important; letter-spacing: -0.01em; }
+body { font-weight: 300; }
+.header, .header.is-scrolled { background: rgba(255, 255, 255, 0.95); border-bottom: 1px solid rgba(var(--fg), 0.08); padding-top: 18px; padding-bottom: 18px; }
+.nav a { font-weight: 400; }
+/* Text over photographs stays white on dark. */
+.hero, .photo-item, .statement-section, .lightbox, .lp-hero, .lp-proof figure, .gallery-card, .contact-image, .about-image {
+    --white: #FFFFFF; --black: #0A0A0A; --fg: 255, 255, 255;
+    --gray-100: #F5F5F5; --gray-200: #E5E5E5; --gray-400: #999; --gray-600: #A3A3A3;
+    color: var(--white);
+}
+.nav a { white-space: nowrap; }
+@media (max-width: 1100px) and (min-width: 769px) { .nav { gap: 18px; } .nav a { font-size: 0.66rem; letter-spacing: 0.1em; } }

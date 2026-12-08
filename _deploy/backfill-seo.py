@@ -421,7 +421,7 @@ def patch_licence_copy():
         write(rel, text, nl, orig)
 
 
-CSS_V = "20261201"
+CSS_V = "20261208"
 
 
 def patch_footer_headings():
