@@ -36,7 +36,7 @@
   // The film only on wide screens with data to spare; phones keep the poster frame.
   var conn = navigator.connection || {};
   if (film && window.innerWidth > 860 && !conn.saveData) {
-    film.src = film.getAttribute('data-src');
+    film.src = '/assets/home/film/film-loop.mp4';
     var play = function () { var r = film.play(); if (r && r.catch) r.catch(function () {}); };
     play(); document.addEventListener('visibilitychange', function () { if (!document.hidden && running) play(); });
   }
