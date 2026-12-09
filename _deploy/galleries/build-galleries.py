@@ -19,7 +19,7 @@ ROOT = Path(__file__).resolve().parents[2]
 GAL = ROOT / "galleries"
 MANIFEST = Path(__file__).with_name("manifest.json")
 SITE = "https://tapephoto.com"
-CSS_V = "20261208"
+CSS_V = "20261209"
 TODAY = date.today().isoformat()
 PERSON = {"@type": "Person", "@id": f"{SITE}/#carlos", "name": "Carlos Martinez", "url": f"{SITE}/"}
 LICENSE_PAGE = f"{SITE}/licensing.html"
@@ -176,7 +176,7 @@ def head(title, desc, canonical, og_img, og_w, og_h, ld, title_es):
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#ffffff">
+    <meta name="theme-color" content="#0A0A0A">
     <title>{esc(title)}</title>
     <meta name="description" content="{esc(desc)}">
     <link rel="canonical" href="{canonical}">

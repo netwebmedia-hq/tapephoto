@@ -179,7 +179,7 @@ function renderPost(post) {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#ffffff">
+    <meta name="theme-color" content="#0A0A0A">
     <title>${esc(brandTitle(post.title))}</title>
     <meta name="description" content="${esc(post.description)}">
     <link rel="canonical" href="${ORIGIN}/blog/${post.slug}.html">
@@ -203,7 +203,7 @@ function renderPost(post) {
     <!-- Fonts are self-hosted (@font-face at the top of style.css); preload the two above-the-fold faces. -->
     <link rel="preload" href="/fonts/inter-300-700.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="/fonts/playfair-display-400-700.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="../style.css?v=20261208">
+    <link rel="stylesheet" href="../style.css?v=20261209">
     <script type="application/ld+json">
 ${JSON.stringify(articleLd, null, 2)}
     </script>
@@ -279,7 +279,7 @@ ${it.img ? `                <a class="blog-card-thumb" href="${esc(it.slug)}.htm
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#ffffff">
+    <meta name="theme-color" content="#0A0A0A">
     <title>Blog | Fotograf&iacute;a Inmobiliaria y Comercial en La Serena - TapePhoto</title>
     <meta name="description" content="Gu&iacute;as pr&aacute;cticas de fotograf&iacute;a inmobiliaria, corporativa, de hoteles y drone en La Serena y Coquimbo: c&oacute;mo preparar la sesi&oacute;n y qu&eacute; esperar del proceso.">
     <link rel="canonical" href="${ORIGIN}/blog/">
@@ -300,7 +300,7 @@ ${it.img ? `                <a class="blog-card-thumb" href="${esc(it.slug)}.htm
     <!-- Fonts are self-hosted (@font-face at the top of style.css); preload the two above-the-fold faces. -->
     <link rel="preload" href="/fonts/inter-300-700.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="/fonts/playfair-display-400-700.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="../style.css?v=20261208">
+    <link rel="stylesheet" href="../style.css?v=20261209">
     <script type="application/ld+json">
 ${JSON.stringify(ld, null, 2)}
     </script>

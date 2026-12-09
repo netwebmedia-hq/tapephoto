@@ -15,7 +15,7 @@ def convert(path: Path) -> None:
     pre = "/" if path.parent.name == "en" else ""
     s = re.sub(r'\s*<link rel="stylesheet" href="/?assets/home/scrollcraft\.css[^"]*">', "", s)
     s = re.sub(r'href="(/?)assets/home/home\.css[^"]*"', r'href="\1assets/home/minimal.css?v=20261208"', s)
-    s = s.replace('<meta name="theme-color" content="#0e0b0b">', '<meta name="theme-color" content="#ffffff">')
+    s = s.replace('<meta name="theme-color" content="#0e0b0b">', '<meta name="theme-color" content="#0A0A0A">')
     s = re.sub(r'\n<div class="sc-grain"[^>]*></div>', "", s)
     s = re.sub(r'\n<!-- Contact strip[^\n]*\n<nav class="strip".*?</nav>', "", s, flags=re.S)
 
