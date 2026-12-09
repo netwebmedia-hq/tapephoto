@@ -9,7 +9,7 @@
     <link rel="alternate" hreflang="es-CL" href="https://tapephoto.com/">
     <link rel="alternate" hreflang="en" href="https://tapephoto.com/en/">
     <link rel="alternate" hreflang="x-default" href="https://tapephoto.com/">
-    <meta name="theme-color" content="#ffffff">
+    <meta name="theme-color" content="#050505">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="TapePhoto">
     <meta property="og:locale" content="es_CL">
@@ -31,7 +31,7 @@
     <link rel="preload" as="image" href="galleries/img/coast-travel-wildlife/coast-travel-wildlife-41-sm.jpg" media="(max-width: 860px)" fetchpriority="high">
     <link rel="preload" href="/fonts/inter-300-700.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="/fonts/playfair-display-400-700.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="assets/home/minimal.css?v=20261208b">
+    <link rel="stylesheet" href="assets/home/minimal.css?v=20261209">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -491,8 +491,8 @@
 
 <a class="skip" href="#work">Saltar a las fotografías</a>
 
-<header class="bar">
-    <a class="bar__mark" href="/" aria-label="TapePhoto, inicio"><img src="images/logo.svg?v=3" alt="TapePhoto" width="240" height="64"></a>
+<header class="bar bar--over">
+    <a class="bar__mark" href="/" aria-label="TapePhoto, inicio"><img class="bar__logo--light" src="images/logo-white.svg?v=2" alt="TapePhoto" width="240" height="64"><img class="bar__logo--dark" src="images/logo.svg?v=3" alt="" width="240" height="64"></a>
     <div class="bar__right">
         <nav class="bar__lang" aria-label="Idioma"><a href="/" lang="es" hreflang="es" aria-current="page">ES</a><span aria-hidden="true">/</span><a href="/en/" lang="en" hreflang="en">EN</a></nav>
         <nav class="bar__nav" aria-label="Sitio"><a href="galleries/">Galerías</a><a href="servicios.html">Servicios</a><a href="licencias.html">Licencias</a><a href="impresiones.html">Impresiones</a><a href="blog/">Blog</a><a href="sobre-mi.html">Sobre mí</a><a href="contacto.html">Contacto</a></nav>
@@ -504,34 +504,19 @@
 
     <!-- Fr. 01. The darkroom, already lit by the safelight: print one hangs on the
          line, its label on the wall, a nearer print out of focus in front. -->
-    <section id="fr-01" class="act-hero" data-sc-act="pin" data-sc-span="1.15" data-span-key="hero" data-sc-drift="#0d0808" tabindex="-1">
-        <div data-sc-stage class="room">
-            <div class="room__wall" aria-hidden="true"></div>
-            <div class="hang">
-                <span class="wire" aria-hidden="true"></span>
-                <figure class="print">
-                    <span class="peg peg--l" aria-hidden="true"></span><span class="peg peg--r" aria-hidden="true"></span>
-                    <picture><source media="(min-width: 861px)" srcset="assets/photos/turismo-atardecer.jpg" width="1000" height="667"><img class="print__still" src="galleries/img/coast-travel-wildlife/coast-travel-wildlife-41-sm.jpg" width="800" height="600" alt="Fotografía de La Serena, Chile, al atardecer" decoding="async" fetchpriority="high"></picture>
-                </figure>
-            </div>
-            <div class="placard">
-                <p class="placard__kicker">TapePhoto · Carlos Martinez</p>
-                <h1 class="placard__title">Fotografía en La Serena y Coquimbo</h1>
-                <p class="placard__lede">Para negocios locales, y un archivo de motorsport, música y viajes que puedes licenciar.</p>
-                <p class="placard__cta"><a class="btn btn--primary" href="contacto.html">Pedir cotización</a> <a class="btn" href="https://youtu.be/Uuzj-2POu4Y" target="_blank" rel="noopener">Ver la película · 6:57</a></p>
-                <div class="label">
-                    <p class="label__code">Fot. 01</p>
-                    <p class="label__title">33 años, 13 países</p>
-                    <p class="label__meta">Una película en fotografías · 6:57</p>
-                    <p class="label__note">Rally, surf, fauna, los Andes, Rapa Nui, el hogar en Coquimbo y las calles de Europa. Todas las fotografías son de Carlos Martinez.</p>
-                    <p class="label__links"><a href="https://youtu.be/Uuzj-2POu4Y" target="_blank" rel="noopener">YouTube</a><a href="galleries/">Galerías</a></p>
-                </div>
-            </div>
-            <div class="near" aria-hidden="true">
-                <div class="print"><img src="galleries/img/coast-travel-wildlife/coast-travel-wildlife-41-sm.jpg" width="800" height="600" alt="Nubes anaranjadas del atardecer sobre los cerros sobre La Serena, Chile"></div>
-            </div>
-            <div class="haze" aria-hidden="true"></div>
+    <!-- Fr. 01. Velocity: the film loop full screen, photographs whoosh across it with motion blur (assets/home/velocity.js). -->
+    <section id="fr-01" class="vel" tabindex="-1">
+        <svg class="vel__defs" aria-hidden="true" focusable="false"><filter id="vel-mb" x="-20%" width="140%" color-interpolation-filters="sRGB"><feGaussianBlur id="vel-mbb" stdDeviation="0 0"/></filter></svg>
+        <video class="vel__film" muted loop playsinline preload="none" poster="assets/home/film/film-loop-poster.jpg" data-src="assets/home/film/film-loop.mp4" aria-label="Película de Carlos Martinez en fotografías"></video>
+        <div class="vel__slide" aria-hidden="true"></div>
+        <div class="vel__shade" aria-hidden="true"></div>
+        <div class="vel__copy">
+            <p class="placard__kicker">TapePhoto · Carlos Martinez</p>
+            <h1 class="placard__title">Fotografía en La Serena y Coquimbo</h1>
+            <p class="placard__lede">Para negocios locales, y un archivo de motorsport, música y viajes que puedes licenciar.</p>
+            <p class="placard__cta"><a class="btn btn--primary" href="contacto.html">Pedir cotización</a> <a class="btn" href="https://youtu.be/Uuzj-2POu4Y" target="_blank" rel="noopener">Ver la película · 6:57</a></p>
         </div>
+        <p class="vel__cap" aria-hidden="true"></p>
     </section>
 
     <!-- Fr. 02 to 08. The rest of the line, travelling sideways. -->
@@ -833,6 +818,7 @@
     </section>
 
 </main>
+<script src="assets/home/velocity.js?v=20261209" defer></script>
 <script src="main.js?v=20261129" defer></script>
 </body>
 </html>

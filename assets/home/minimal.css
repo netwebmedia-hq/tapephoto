@@ -161,3 +161,42 @@ section { padding: clamp(48px, 8vw, 120px) var(--pad) 0; }
   .archive__nums { gap: 20px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+
+/* ---------- hero "Velocity" (2026-12-09): film loop + photos with motion blur (velocity.js) ---------- */
+.vel { position: relative; height: 100vh; height: 100svh; min-height: 560px; padding: 0; overflow: hidden; background: #050505 url(/assets/home/film/film-loop-poster.jpg) center/cover no-repeat; color: #f2f2f2; }
+.vel__defs { position: absolute; width: 0; height: 0; }
+.vel__film, .vel__slide { position: absolute; inset: 0; width: 100%; height: 100%; }
+.vel__film { object-fit: cover; filter: brightness(.55) saturate(.9); }
+.vel__slide { background: center/cover no-repeat; opacity: 0; filter: url(#vel-mb); will-change: transform, opacity; }
+.vel__slide.in { animation: vel-whoosh 3.6s cubic-bezier(.2, .8, .2, 1) forwards; }
+.vel__slide.is-still { opacity: 1; filter: none; }
+@keyframes vel-whoosh {
+  0% { opacity: 0; transform: translateX(60%) scale(1.08); }
+  18% { opacity: 1; }
+  30% { transform: translateX(0) scale(1.02); }
+  80% { opacity: 1; transform: translateX(-2%) scale(1); }
+  100% { opacity: 0; transform: translateX(-40%) scale(1); }
+}
+.vel__shade { position: absolute; inset: 0; background: radial-gradient(ellipse at center, transparent 40%, rgba(0,0,0,.65) 100%), linear-gradient(to top, rgba(0,0,0,.6), transparent 45%); }
+.vel__copy { position: absolute; left: var(--pad); right: var(--pad); bottom: clamp(32px, 6vh, 64px); max-width: 780px; }
+.vel .placard__kicker { color: rgba(255,255,255,.75); }
+.vel .placard__title { color: #fff; font-size: clamp(2.4rem, 5.4vw, 4.8rem); line-height: 1.02; }
+.vel .placard__lede { color: rgba(255,255,255,.8); }
+.vel .btn { color: #fff; border-color: rgba(255,255,255,.7); }
+.vel .btn:hover { background: #fff; color: #111; }
+.vel .btn--primary { color: #170807; border-color: #ff6450; }
+.vel__cap { position: absolute; right: var(--pad); bottom: clamp(36px, 6vh, 68px); font-size: .7rem; letter-spacing: .2em; text-transform: uppercase; color: rgba(255,255,255,.7); }
+
+/* Header over the hero: transparent with the white logo, white bar once the hero is gone. */
+.bar.bar--over { position: fixed; left: 0; right: 0; background: transparent; transition: background .3s, border-color .3s; }
+.bar--over .bar__nav a, .bar--over .bar__lang a { color: rgba(255,255,255,.8); }
+.bar--over .bar__nav a:hover, .bar--over .bar__lang a[aria-current="page"] { color: #fff; }
+.bar--over .bar__logo--dark, .bar--over.bar--solid .bar__logo--light { display: none; }
+.bar--over.bar--solid .bar__logo--dark { display: block; }
+.bar--over.bar--solid { background: rgba(255,255,255,.96); border-bottom-color: var(--line); }
+.bar--over.bar--solid .bar__nav a, .bar--over.bar--solid .bar__lang a { color: var(--soft); }
+.bar--over.bar--solid .bar__nav a:hover, .bar--over.bar--solid .bar__lang a[aria-current="page"] { color: var(--ink); }
+@media (max-width: 640px) {
+  .vel__cap { display: none; }
+  .vel .placard__lede { font-size: .95rem; }
+}
