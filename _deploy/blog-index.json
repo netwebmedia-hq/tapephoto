@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "items": [
+    {
+      "slug": "fotografia-bares-cocteleria-guia",
+      "title": "Fotografía para bares y coctelería: qué esperar y cómo prepararse",
+      "tag": "Empresas",
+      "description": "Guía para propietarios de bares y coctelería sobre cómo contratar fotografía profesional de tragos, barra y ambiente. Qué incluir, cómo prepararse, cuándo hacerlo.",
+      "readTime": "8 min",
+      "published": "2026-12-15",
+      "img": "/assets/photos/empresas-retrato-2-sm.jpg",
+      "imgAlt": "Retrato en primer plano con luz de tarde"
+    },
     {
       "slug": "fotografia-banqueteria-catering-vale-la-pena",
       "title": "Fotografía para banqueteras: cuándo invertir y cuándo no",
