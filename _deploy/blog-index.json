@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "items": [
+    {
+      "slug": "fotografia-casas-patrimoniales-checklist",
+      "title": "Preparar una casa patrimonial para fotografía: checklist antes de la sesión",
+      "tag": "Inmobiliaria",
+      "description": "Qué revisar en una propiedad histórica del centro de La Serena antes de la sesión de fotos. Detalles que mejoran la venta o arriendo.",
+      "readTime": "8 min",
+      "published": "2026-12-16",
+      "img": "/assets/photos/inmobiliaria-aerea-sm.jpg",
+      "imgAlt": "Vista aérea de un sector residencial"
+    },
     {
       "slug": "fotografia-bares-cocteleria-guia",
       "title": "Fotografía para bares y coctelería: qué esperar y cómo prepararse",
