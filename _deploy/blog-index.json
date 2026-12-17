@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "items": [
+    {
+      "slug": "fotografia-maquinaria-arriendo-checklist",
+      "title": "Checklist antes de fotografiar maquinaria y equipos para venta",
+      "tag": "Empresas",
+      "description": "Prepara tu maquinaria para fotos profesionales. Checklist de limpieza, iluminación y detalles que mejoran la venta o arriendo.",
+      "readTime": "8 min",
+      "published": "2026-12-17",
+      "img": "/assets/photos/inmobiliaria-cover-sm.jpg",
+      "imgAlt": "Portada: bloques isométricos superpuestos"
+    },
     {
       "slug": "fotografia-escuelas-de-conduccion-que-esperar",
       "title": "Fotografía para escuelas de conducción: qué esperar del proceso",
