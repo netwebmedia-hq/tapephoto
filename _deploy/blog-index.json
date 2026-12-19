@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "items": [
+    {
+      "slug": "fotografia-productos-regionales-vale-la-pena",
+      "title": "Fotografía de productos regionales: cuándo invertir en profesional",
+      "tag": "Empresas",
+      "description": "Guía para productores locales: cuándo la fotografía profesional aumenta ventas y cuándo es suficiente una buena foto con el celular.",
+      "readTime": "9 min",
+      "published": "2026-12-19",
+      "img": "/assets/photos/empresas-retrato-sm.jpg",
+      "imgAlt": "Retrato en exteriores con luz natural"
+    },
     {
       "slug": "fotografia-olivares-agroturismo-que-esperar",
       "title": "Fotografía para olivares y agroturismo: qué esperar del proceso",
