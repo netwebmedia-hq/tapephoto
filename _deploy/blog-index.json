@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "items": [
+    {
+      "slug": "fotografia-servicios-a-domicilio-errores",
+      "title": "Fotografía para servicios a domicilio: errores que cuestan clientes",
+      "tag": "Empresas",
+      "description": "Gasfitería, aseo, jardinería. Qué hace que una foto de servicio fracase y cómo arreglarlo para convertir consultas en trabajos.",
+      "readTime": "8 min",
+      "published": "2026-12-21",
+      "img": "/assets/photos/empresas-retrato-sm.jpg",
+      "imgAlt": "Retrato en exteriores con luz natural"
+    },
     {
       "slug": "fotografia-residencias-adulto-mayor-errores",
       "title": "Fotografía para adulto mayor: errores que espantan a las familias",
