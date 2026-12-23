@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "items": [
+    {
+      "slug": "fotos-campana-financiamiento-colectivo-vale-la-pena",
+      "title": "Fotografía profesional para preventa: cuándo invertir y cuándo no",
+      "tag": "Inmobiliaria",
+      "description": "Guía para decidir si contratar fotos profesionales en una campaña de preventa o financiamiento colectivo. Qué factores determinan el retorno.",
+      "readTime": "8 min",
+      "published": "2026-12-23",
+      "img": "/assets/photos/inmobiliaria-aerea-sm.jpg",
+      "imgAlt": "Vista aérea de un sector residencial"
+    },
     {
       "slug": "fotografia-tiendas-de-mascotas-que-esperar",
       "title": "Fotografía para tiendas de mascotas: qué esperar del proceso",
