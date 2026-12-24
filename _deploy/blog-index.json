@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "items": [
+    {
+      "slug": "fotografia-proveedores-mineros-guia",
+      "title": "Fotografía para minería: equipos, faenas y certificaciones",
+      "tag": "Empresas",
+      "description": "Qué necesita documentar una empresa minera en fotos, cómo preparar una faena para el fotógrafo y por qué la calidad importa en auditorías.",
+      "readTime": "9 min",
+      "published": "2026-12-24",
+      "img": "/assets/photos/empresas-retrato-sm.jpg",
+      "imgAlt": "Retrato en exteriores con luz natural"
+    },
     {
       "slug": "fotos-campana-financiamiento-colectivo-vale-la-pena",
       "title": "Fotografía profesional para preventa: cuándo invertir y cuándo no",

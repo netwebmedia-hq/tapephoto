@@ -6,7 +6,7 @@
 - Author: Carlos Martinez, photographer (Coquimbo, Chile). Instagram: https://www.instagram.com/tapephotocom/
 - Contact: carlos@netwebmedia.com · Book a meeting: https://cal.com/carlos-martinez-net/discovery
 - Quotes: every session is quoted per project; request one through the contact form (https://tapephoto.com/contact.html) or a booked meeting (https://cal.com/carlos-martinez-net/discovery). No prices are published on the site.
-- 177 Spanish-language blog articles published so far.
+- 178 Spanish-language blog articles published so far.
 
 ## Main pages
 - [Inicio (Español)](https://tapephoto.com/): home page in Spanish, selected work, local business photography overview, FAQ
@@ -30,6 +30,7 @@
 
 ## All blog articles (Spanish, newest first)
 
+- [Fotografía para minería: equipos, faenas y certificaciones](https://tapephoto.com/blog/fotografia-proveedores-mineros-guia.html) [Empresas]: Qué necesita documentar una empresa minera en fotos, cómo preparar una faena para el fotógrafo y por qué la calidad importa en auditorías.
 - [Fotografía profesional para preventa: cuándo invertir y cuándo no](https://tapephoto.com/blog/fotos-campana-financiamiento-colectivo-vale-la-pena.html) [Inmobiliaria]: Guía para decidir si contratar fotos profesionales en una campaña de preventa o financiamiento colectivo. Qué factores determinan el retorno.
 - [Fotografía para tiendas de mascotas: qué esperar del proceso](https://tapephoto.com/blog/fotografia-tiendas-de-mascotas-que-esperar.html) [Empresas]: Guía sobre cómo funciona una sesión de fotografía profesional para tiendas de mascotas, peluquerías caninas y guarderías. Agenda, duración y entregas.
 - [Fotografía para servicios a domicilio: errores que cuestan clientes](https://tapephoto.com/blog/fotografia-servicios-a-domicilio-errores.html) [Empresas]: Gasfitería, aseo, jardinería. Qué hace que una foto de servicio fracase y cómo arreglarlo para convertir consultas en trabajos.
